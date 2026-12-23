@@ -1,16 +1,15 @@
-## Hi there 👋
+# Welcome to RootSignal 🔐
 
-<!--
-**RootSignal55/RootSignal55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning cybersecurity through hands-on practice and real-world labs.
 
-Here are some ideas to get you started:
+Here, I share what I'm learning, the tools I use, and projects I work on along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm learning
+- Networking
+- Linux
+- Security Operations
+- Bash Scripting
+- Vulnerability Assessment
+
+Still learning, still building. One step at a time.
+
